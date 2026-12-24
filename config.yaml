@@ -1,0 +1,12 @@
+# Safe defaults for a new AI employee. Loosen these only after it has earned your trust.
+memory:
+  write_approval: true      # owner reviews what it remembers
+skills:
+  write_approval: true      # owner approves any new or changed skill
+curator:
+  consolidate: false        # no automatic merging or rewriting of its notes
+delegation:
+  subagent_auto_approve: false   # it asks before handing work to a helper agent
+terminal:
+  home_mode: profile        # keeps its files inside its own profile folder
+# No scheduled jobs here on purpose. Set up a schedule yourself once you trust it.

@@ -1,0 +1,16 @@
+name: seo-aeo
+version: 1.0.0
+description: >-
+  SEO & AEO is an AI employee that helps your business show up in Google and in AI answers
+  like ChatGPT and Perplexity. It audits your website, runs a local SEO and Google Business
+  Profile checklist, researches the questions customers ask, and writes content briefs, page
+  drafts and schema suggestions. It never changes your live site or profile without your OK.
+hermes_requires: ">=0.20.0"
+author: Pierce Hammonds / Leverage AI
+license: MIT
+# No API keys are required. Search Console or analytics access is optional and read-only.
+distribution_owned:
+  - distribution.yaml
+  - SOUL.md
+  - config.yaml
+  - skills/leverage-seo-aeo
